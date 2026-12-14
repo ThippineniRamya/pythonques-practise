@@ -9,3 +9,188 @@ Online Stock Span	901
 Largest Rectangle in Histogram	84
 Trapping Rain Water	42
 Second Greater Element
+Implement Queue using Two Stacks
+Remove K Digits
+
+
+
+Coding Round Preparation — Pattern Wise
+1. Arrays
+Learn: traversal, indexing, max/min, in-place operations.
+#	Problem	Level
+1	Largest element in array	Easy
+2	Second largest element	Easy
+3	Check if array is sorted	Easy
+4	Remove duplicates from sorted array	Easy
+5	Move zeros to end	Easy
+6	Left rotate array by one	Easy
+7	Rotate array by K positions	Medium
+8	Missing number	Easy
+9	Find duplicate number	Easy–Medium
+10	Majority element	Medium
+
+2. Strings
+Learn: indexing, slicing, frequency, character comparisons.
+#	Problem	Level
+1	Reverse a string	Easy
+2	Check palindrome	Easy
+3	Count vowels and consonants	Easy
+4	Character frequency	Easy
+5	Remove duplicate characters	Easy
+6	Anagram check	Easy
+7	First non-repeating character	Easy–Medium
+8	Reverse words in a string	Medium
+9	Longest common prefix	Easy
+10	Valid parentheses	Easy–Medium
+
+3. Hashing / Dictionaries / Sets
+Learn: frequency counting, lookup, storing values, reducing O(n²) to O(n).
+#	Problem	Level
+1	Two Sum	Easy
+2	Contains Duplicate	Easy
+3	Find frequency of elements	Easy
+4	First non-repeating element	Easy
+5	Intersection of two arrays	Easy
+6	Union of two arrays	Easy
+7	Group Anagrams	Medium
+8	Longest Consecutive Sequence	Medium
+9	Subarray Sum Equals K	Medium
+10	Count pairs with given sum	Easy–Medium
+
+4. Two Pointers
+Learn: left and right pointers, moving pointers based on conditions.
+#	Problem	Level
+1	Reverse an array	Easy
+2	Palindrome string	Easy
+3	Two Sum II (sorted array)	Easy
+4	Remove duplicates from sorted array	Easy
+5	Move zeros	Easy
+6	Merge two sorted arrays	Easy–Medium
+7	3Sum	Medium
+8	Container With Most Water	Medium
+9	Valid Palindrome	Easy
+10	Sort Colors (Dutch National Flag)	Medium
+
+5. Sliding Window
+Learn: maintaining a window and expanding/shrinking it.
+#	Problem	Level
+1	Maximum sum subarray of size K	Easy
+2	Average of subarrays of size K	Easy
+3	Maximum sum of size K	Easy
+4	Longest substring without repeating characters	Medium
+5	Longest substring with K distinct characters	Medium
+6	Minimum Size Subarray Sum	Medium
+7	Minimum Window Substring	Hard
+8	Find all anagrams in a string	Medium
+
+6. Binary Search
+Learn: sorted arrays, search space, low, high, mid.
+#	Problem	Level
+1	Binary Search	Easy
+2	Search Insert Position	Easy
+3	First and Last Position	Medium
+4	Count occurrences in sorted array	Easy–Medium
+5	Search in Rotated Sorted Array	Medium
+6	Find Minimum in Rotated Sorted Array	Medium
+7	Square root of a number	Easy
+8	Peak Element	Medium
+9	Find the missing number	Easy
+10	Koko Eating Bananas	Medium
+
+7. Sorting
+Learn: built-in sorting, sorting logic, comparisons.
+#	Problem	Level
+1	Bubble Sort	Easy
+2	Selection Sort	Easy
+3	Insertion Sort	Easy
+4	Merge Sort	Medium
+5	Quick Sort	Medium
+6	Sort 0s, 1s and 2s	Medium
+7	Merge two sorted arrays	Easy
+8	Merge Intervals	Medium
+
+8. Stack
+Learn: LIFO, push, pop, peek.
+#	Problem	Level
+1	Implement Stack	Easy
+2	Valid Parentheses	Easy
+3	Reverse a string using stack	Easy
+4	Next Greater Element	Medium
+5	Stock Span Problem	Medium
+6	Min Stack	Medium
+7	Daily Temperatures	Medium
+8	Evaluate Reverse Polish Notation	Medium
+
+9. Queue
+Learn: FIFO, enqueue, dequeue.
+#	Problem	Level
+1	Implement Queue	Easy
+2	Implement Queue using Stack	Easy–Medium
+3	Implement Stack using Queue	Easy–Medium
+4	Circular Queue	Medium
+5	Sliding Window Maximum	Hard
+
+10. Linked List
+Learn: nodes, pointers, next, traversal.
+#	Problem	Level
+1	Create and traverse linked list	Easy
+2	Insert node	Easy
+3	Delete node	Easy
+4	Reverse Linked List	Easy
+5	Middle of Linked List	Easy
+6	Detect Cycle	Easy–Medium
+7	Merge Two Sorted Lists	Easy
+8	Remove Nth Node from End	Medium
+9	Intersection of Two Linked Lists	Easy–Medium
+10	Palindrome Linked List	Easy–Medium
+
+11. Recursion & Backtracking
+Learn: base case, recursive calls, call stack, undoing choices.
+#	Problem	Level
+1	Factorial	Easy
+2	Fibonacci	Easy
+3	Sum of N numbers	Easy
+4	Sum of digits	Easy
+5	Reverse a string	Easy
+6	Palindrome	Easy
+7	Subsets / Power Set	Medium
+8	Subsequences	Medium
+9	Permutations	Medium
+10	Combination Sum	Medium
+11	Tower of Hanoi	Medium
+12	Rat in a Maze	Medium
+
+12. Intervals
+Learn: overlapping intervals, start/end comparison, merging.
+#	Problem	Level
+1	Merge Intervals	Medium
+2	Insert Interval	Medium
+3	Meeting Rooms	Easy–Medium
+4	Meeting Rooms II	Medium
+5	Non-overlapping Intervals	Medium
+
+13. Dynamic Programming (DP)
+Learn: recursion, memoization, tabulation, space optimization.
+#	Problem	Level
+1	Fibonacci	Easy
+2	Climbing Stairs	Easy
+3	Min Cost Climbing Stairs	Easy
+4	House Robber	Medium
+5	Maximum Subarray	Easy–Medium
+6	Coin Change	Medium
+7	Subset Sum	Medium
+8	Unique Paths	Medium
+9	Longest Common Subsequence	Medium
+10	Longest Increasing Subsequence	Medium
+
+14. Matrix / 2D Arrays
+Learn: row/column traversal, nested loops.
+#	Problem	Level
+1	Print matrix row-wise	Easy
+2	Print matrix column-wise	Easy
+3	Transpose Matrix	Easy
+4	Diagonal Sum	Easy
+5	Search in Matrix	Easy–Medium
+6	Rotate Matrix 90 degrees	Medium
+7	Spiral Matrix	Medium
+8	Set Matrix Zeroes

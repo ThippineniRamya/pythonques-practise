@@ -45,15 +45,15 @@
 # print(valid("{}()[]"))
 
 '''minimum additions to make valid brackets'''
-s="()((("
-stack=[]
-for i in s:
-    if i=='(':
-        stack.append(i)
-    else:
-        if len(stack)!=0:
-            stack.pop()
-        else:
-            stack.append(i)
-print(len(stack))
+# s="()((("
+# stack=[]
+# for i in s:
+#     if i=='(':
+#         stack.append(i)
+#     else:
+#         if len(stack)!=0:
+#             stack.pop()
+#         else:
+#             stack.append(i)
+# print(len(stack))
 

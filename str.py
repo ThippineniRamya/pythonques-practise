@@ -95,18 +95,18 @@
 # result = " ".join(s.split()[::-1])
 # print(result)
 '''Find Word with Maximum Vowels  Input: apple orange sky Output: orange'''
-s="apple orange sky"
-max=""
-vowel_count=0
-for i in s.split():
-    count=0
-    for ch in i:
-        if ch in "aeiou":
-            count+=1
-    if count>vowel_count:
-        vowel_count=count
-        max=i
-print(max)
+# s="apple orange sky"
+# max=""
+# vowel_count=0
+# for i in s.split():
+#     count=0
+#     for ch in i:
+#         if ch in "aeiou":
+#             count+=1
+#     if count>vowel_count:
+#         vowel_count=count
+#         max=i
+# print(max)
 '''Count Vowels in Each Word  Input: python is easy  Output:python → 1
 is → 1
 easy → 2'''
@@ -363,12 +363,12 @@ Output: programming'''
 '''Reverse Each Word
 Input: python is easy
 Output: nohtyp si ysae'''
-# s = "python is easy"
-# words = s.split()
-# result = []
-# for word in words:
-#     result.append(word[::-1])
-# print(' '.join(result))
+s = "python is easy"
+words = s.split()
+result = []
+for word in words:
+    result.append(word[::-1])
+print(' '.join(result))
 '''Reverse Word Order
 # Input: python is easy
 # Output: easy is python'''
@@ -772,12 +772,24 @@ String 2: abxcde'''
 #     if i not in s1:
 #         print(i)
 '''if two string are equla without using =='''
-s="ramya"
-s1="ramya"
-if s is s1:
-    print("true")
-else:
-    print("false")
-
+# s="ramya"
+# s1="ramya"
+# if s is s1:
+#     print("true")
+# else:
+#     print("false")
+'''string compression '''
+s="aabbccc"
+freq={}
+for i in s:
+    if i not in freq:
+        freq[i]=1
+    else:
+        freq[i]+=1
+res=[]
+for key,val in freq.items():
+    res.append(key+str(val))
+print(res)
+print("".join(res))
 
 

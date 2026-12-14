@@ -5,16 +5,14 @@
 #     if i >large:
 #         large=i
 # print(large)
-'''seconf largest element in a list'''
+'''second largest element in a list'''
 # l1=[1,23,4,5,6,7]
 # large=float('-inf')
 # second=float('-inf')
 # for nums in l1:
-#     if nums>large:
-        
+#     if nums>large: 
 #         second=large
 #         large=nums
-        
 #     elif nums>second and nums!=large:
 #         second=nums
 # print(second)
@@ -22,7 +20,7 @@
 # lst=[1,2,3,4,5]
 # count=0
 # for i in lst:
-#     count+=i
+#     count+=1
 # print(i)
 '''sum od elemnst in  a list'''
 # lst=[1,2,3,4,5]
@@ -104,7 +102,6 @@ Find duplicate elements in a list.'''
 #     if i not in dup:
 #         dup.append(i)
 # print(dup)
-
 # print(set(list))# order not preserverd
 # using set printitng duplicate elements
 # arr = [1, 2, 3, 2, 4, 5, 1, 3]
@@ -237,15 +234,13 @@ Find duplicate elements in a list.'''
 # print(freq)
 '''Find frequency of a given number'''
 # arr = [2, 3, 2, 5, 3, 2, 4, 5, 3]
-
 # target = 5
 # count = 0
-
 # for num in arr:
 #     if num == target:
 #         count += 1
-
 # print("Frequency:", count)
+
 '''Find the most frequent element'''
 # arr = [2, 3, 2, 5, 3, 2, 4, 5, 3]
 # count = {}
@@ -347,14 +342,6 @@ Find duplicate elements in a list.'''
 #         if arr[i]+arr[j]==target:
 #             print(arr[i],arr[j])
 
-'''find triplet sum fro given number'''
-# arr = [1, 2, 3, 4, 5, 6]
-# target = 10
-# for i in range(len(arr)):
-#     for j in range(i+1,len(arr)):
-#         for k in range(j+1,len(arr)):
-#             if arr[i]+arr[j]+arr[k]==target:
-#                 print(arr[i] ,arr[j] ,arr[k])
 '''print elemts ina  areverse order'''
 # arr = [10, 20, 30, 40, 50]
 
@@ -366,7 +353,7 @@ Find duplicate elements in a list.'''
 # for i in arr:
 #     rev=[i]+rev
 # print(rev)
-'''maximum and minum element in a list'''
+'''maximum and minimum element in a list'''
 # arr = [10, 5, 25, 3, 18]
 
 # maximum = arr[0]
@@ -433,14 +420,15 @@ Find duplicate elements in a list.'''
 #     if freq[i]>n/2:
 #         print(i)
 '''Find the Maximum Difference Between Two Elements'''
-# nums = [7, 1, 5, 3, 6, 4]
-
-# min_element = nums[0]
-# max_diff = 0
-
-# for num in nums:
-#     min_element = min(min_element, num)
-#     max_diff = max(max_diff, num - min_element)
+# arr = [7, 1, 5, 3, 6, 4]
+# min_value = arr[0]
+# max_diff = arr[1] - arr[0]
+# for i in range(1, len(arr)):
+#     diff = arr[i] - min_value
+#     if diff > max_diff:
+#         max_diff = diff
+#     if arr[i] < min_value:
+#         min_value = arr[i]
 # print(max_diff)
 # '''find longest subarray sum'''
 # arr= [-2, 1, -3, 4, -1, 2, 1, -5, 4]
@@ -536,24 +524,35 @@ Find duplicate elements in a list.'''
 #         result.append(negative[i])
 # print(result)
 
-'''merge two sorted arays uisng two pointers'''
-a = [1, 3, 5, 7]
-b = [2, 4, 6, 8]
-i = 0
-j = 0
-res = []
-while i < len(a) and j < len(b):
-    if a[i] < b[j]:
-        res.append(a[i])
-        i += 1
-    else:
-        res.append(b[j])
-        j += 1
-while i < len(a):
-    res.append(a[i])
-    i += 1
-while j < len(b):
-    res.append(b[j])
-    j += 1
-print(res) 
+
 # print without list and commas use print(*res)
+
+'''find unique eleemnts only'''
+# n= [4, 2, 7, 4, 8, 2, 9, 7, 7, 3]
+# freq={}
+# for i in n:
+#     if  not i in freq:
+#         freq[i]=1
+#     else:
+#         freq[i]+=1
+# li=[]
+# for key in freq:
+#     if freq[key]==1:
+#         li.append(key)
+# print(li)
+
+arr = [1, 2, -3, -4, 5, -6]
+pos = []
+neg = []
+for num in arr:
+    if num >= 0:
+        pos.append(num)
+    else:
+        neg.append(num)
+result = []
+for i in range(min(len(pos), len(neg))):
+    result.append(pos[i])
+    result.append(neg[i])
+result.extend(pos[len(neg):])
+result.extend(neg[len(pos):])
+print(result)

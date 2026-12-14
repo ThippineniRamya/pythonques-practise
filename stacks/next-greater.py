@@ -20,19 +20,19 @@
 # a=[19,4,2,11,6,5,3,10]
 # print(great(a))
 '''next grater element using optimla '''
-arr=[19,4,2,11,6,5,3,10]
-n=len(arr)
-stack=[]
-ans=[-1]*n
-for i in range(len(arr)-1,-1,-1):
+# arr=[19,4,2,11,6,5,3,10]
+# n=len(arr)
+# stack=[]
+# ans=[-1]*n
+# for i in range(len(arr)-1,-1,-1):
 
-    while len(stack)!=0 and stack[-1]<=arr[i]:
-        stack.pop()
-    if len(stack)!=0:
-        ans[i]=stack[-1]
+#     while len(stack)!=0 and stack[-1]<=arr[i]:
+#         stack.pop()
+#     if len(stack)!=0:
+#         ans[i]=stack[-1]
     
-    stack.append(arr[i])
-print(ans)
+#     stack.append(arr[i])
+# print(ans)
 '''next privous greater element'''
 # arr=[19,4,2,11,6,5,3,10]
 # n=len(arr)
@@ -46,3 +46,25 @@ print(ans)
     
 #     stack.append(arr[i])
 # print(ans)
+'''greter eekemt using two arryas'''
+
+nums1 = [4, 1, 2]
+nums2 = [1, 3, 4, 2]
+
+stack = []
+dic = {}
+
+for i in nums2:
+
+    while stack and stack[-1] < i:
+        a = stack.pop()
+        dic[a] = i
+
+    stack.append(i)
+
+ans = []
+
+for i in nums1:
+    ans.append(dic.get(i, -1))
+
+print(ans)

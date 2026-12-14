@@ -3,7 +3,6 @@
 # def num(n):
 #     if n==0:
 #         return 
-    
 #     num(n-1)
 #     print(n)
 # num(5)
@@ -70,12 +69,54 @@
 #     res.append(fib(i))
 #     # print(fib(i),end=" ")
 # print(res)
-
-# lis=[12,3,4,5,6,1,7]
-# target=10
-# res=[]
-# for i in range(len(lis)):
-#     for j in range(i+1,len(lis)):
-#         if lis[i]+lis[j]==target:
-#             res.append((lis[i],lis[j]))
-# print(res)
+'''print n to 1'''
+# def num(n):
+#     if n==0:
+#         return 0
+#     print(n)
+#     num(n-1)
+# num(5)
+'''print 1 to n'''
+# def num(n):
+#     if n==0:
+#         return 0
+#     num(n-1)
+#     print(n)
+# num(5)
+'''sum of numbers'''
+# def sum_num(n):
+#     if n==0:
+#         return 0
+#     return n+sum_num(n-1)
+# print(sum_num(5))
+'''factorial using recurssion'''
+# def fact(n):
+#     if n==0:
+#         return 1
+#     return n*fact(n-1)
+# print(fact(4))
+'''Power of a Number'''
+# def pow(base,exp):
+#     if exp==0:
+#         return 1
+#     return base*pow(base,(exp-1))
+# print(pow(2,4))
+'''count of digit'''
+# def cout_digit(digi,count):
+#     if digi==0:
+#         return count
+#     return cout_digit(digi//10,count+1)
+# print(cout_digit(12345,0))
+'''fibnocci '''
+# def fib(n):
+#     if n<=1:
+#         return 1
+#     return fib(n-1)+fib(n-2)
+# print(fib(10))
+'''sum of elemnt sin alist'''
+# def sum_list(nums):
+#     if len(nums) == 0:
+#         return 0
+#     return nums[0] + sum_list(nums[1:])
+# nums = [10, 20, 30, 40, 50]
+# print(sum_list(nums))
